@@ -1,0 +1,2463 @@
+[0m00:47:44.336135 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ca88590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10df82e90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10df82d50>]}
+
+
+============================== 00:47:44.339952 | afeeff39-f5b5-4cd5-bee7-e438703aa0cd ==============================
+[0m00:47:44.339952 [info ] [MainThread]: Running with dbt=1.12.0
+[0m00:47:44.340668 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'static_parser': 'True', 'introspect': 'True', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'log_format': 'default', 'target_path': 'None', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'indirect_selection': 'eager', 'empty': 'None', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'profiles_dir': '.', 'no_print': 'None', 'log_path': '/Users/varshinis/Projects/Treez assignment/logs', 'use_experimental_parser': 'False', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'fail_fast': 'False', 'debug': 'False'}
+[0m00:47:44.352147 [info ] [MainThread]: dbt version: 1.12.0
+[0m00:47:44.352386 [info ] [MainThread]: python version: 3.14.4
+[0m00:47:44.352543 [info ] [MainThread]: python path: /Users/varshinis/Projects/Treez/.venv/bin/python3.14
+[0m00:47:44.352686 [info ] [MainThread]: os info: macOS-26.5.2-arm64-arm-64bit-Mach-O
+[0m00:47:44.426074 [info ] [MainThread]: Using profiles dir at .
+[0m00:47:44.426363 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m00:47:44.426521 [info ] [MainThread]: Using dbt_project.yml file at /Users/varshinis/Projects/Treez assignment/dbt_project.yml
+[0m00:47:44.427483 [info ] [MainThread]: adapter type: duckdb
+[0m00:47:44.427653 [info ] [MainThread]: adapter version: 1.10.1
+[0m00:47:44.492545 [info ] [MainThread]: Configuration:
+[0m00:47:44.492863 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:47:44.493032 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:47:44.493177 [info ] [MainThread]: Required dependencies:
+[0m00:47:44.493397 [debug] [MainThread]: Executing "git --help"
+[0m00:47:44.511864 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:47:44.512458 [debug] [MainThread]: STDERR: "b''"
+[0m00:47:44.512667 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:47:44.512847 [info ] [MainThread]: Connection:
+[0m00:47:44.513030 [info ] [MainThread]:   database: treez_scd2
+[0m00:47:44.513167 [info ] [MainThread]:   schema: main
+[0m00:47:44.513296 [info ] [MainThread]:   path: outputs/treez_scd2.duckdb
+[0m00:47:44.513421 [info ] [MainThread]:   config_options: None
+[0m00:47:44.513542 [info ] [MainThread]:   extensions: None
+[0m00:47:44.513670 [info ] [MainThread]:   settings: {}
+[0m00:47:44.513793 [info ] [MainThread]:   external_root: .
+[0m00:47:44.513915 [info ] [MainThread]:   use_credential_provider: None
+[0m00:47:44.514040 [info ] [MainThread]:   attach: None
+[0m00:47:44.514160 [info ] [MainThread]:   filesystems: None
+[0m00:47:44.514281 [info ] [MainThread]:   remote: None
+[0m00:47:44.514401 [info ] [MainThread]:   plugins: None
+[0m00:47:44.514519 [info ] [MainThread]:   disable_transactions: False
+[0m00:47:44.514906 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:47:44.571404 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m00:47:44.602855 [debug] [MainThread]: Using duckdb connection "debug"
+[0m00:47:44.603125 [debug] [MainThread]: On debug: select 1 as id
+[0m00:47:44.603303 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:47:44.608172 [debug] [MainThread]: DuckDB adapter: duckdb error: IO Error: Cannot open file "/Users/varshinis/Projects/Treez assignment/outputs/treez_scd2.duckdb": No such file or directory
+[0m00:47:44.608420 [debug] [MainThread]: DuckDB adapter: Error running SQL: select 1 as id
+[0m00:47:44.608584 [debug] [MainThread]: DuckDB adapter: Rolling back transaction.
+[0m00:47:44.608733 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:47:44.611544 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m00:47:44.611783 [info ] [MainThread]: [31m1 check failed:[0m
+[0m00:47:44.611946 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >IO Error: Cannot open file "/Users/varshinis/Projects/Treez assignment/outputs/treez_scd2.duckdb": No such file or directory
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m00:47:44.614295 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.34214643, "process_in_blocks": "0", "process_kernel_time": 0.161443, "process_mem_max_rss": "158531584", "process_out_blocks": "0", "process_user_time": 1.080084}
+[0m00:47:44.614630 [debug] [MainThread]: Command `dbt debug` failed at 00:47:44.614562 after 0.34 seconds
+[0m00:47:44.614843 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:47:44.615066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e05f950>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e1d4b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e11b570>]}
+[0m00:47:44.615327 [debug] [MainThread]: Flushing usage events
+[0m00:47:44.940450 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:47:47.629902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b654590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cb4ee90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cb4ed50>]}
+
+
+============================== 00:47:47.633575 | d963b5c9-6182-4c3c-bb17-dd433a9017a2 ==============================
+[0m00:47:47.633575 [info ] [MainThread]: Running with dbt=1.12.0
+[0m00:47:47.634001 [debug] [MainThread]: running dbt with arguments {'log_path': '/Users/varshinis/Projects/Treez assignment/logs', 'maximum_seed_size_mib': '1', 'profiles_dir': '.', 'log_format': 'default', 'introspect': 'True', 'quiet': 'False', 'target_path': 'None', 'empty': 'None', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'write_json': 'True', 'log_cache_events': 'False', 'printer_width': '80', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'warn_error': 'None', 'use_experimental_parser': 'False', 'no_print': 'None', 'debug': 'False', 'use_colors': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'invocation_command': 'dbt debug --profiles-dir .', 'fail_fast': 'False'}
+[0m00:47:47.641406 [info ] [MainThread]: dbt version: 1.12.0
+[0m00:47:47.641715 [info ] [MainThread]: python version: 3.14.4
+[0m00:47:47.641875 [info ] [MainThread]: python path: /Users/varshinis/Projects/Treez/.venv/bin/python3.14
+[0m00:47:47.642017 [info ] [MainThread]: os info: macOS-26.5.2-arm64-arm-64bit-Mach-O
+[0m00:47:47.714910 [info ] [MainThread]: Using profiles dir at .
+[0m00:47:47.715243 [info ] [MainThread]: Using profiles.yml file at ./profiles.yml
+[0m00:47:47.715409 [info ] [MainThread]: Using dbt_project.yml file at /Users/varshinis/Projects/Treez assignment/dbt_project.yml
+[0m00:47:47.716440 [info ] [MainThread]: adapter type: duckdb
+[0m00:47:47.716615 [info ] [MainThread]: adapter version: 1.10.1
+[0m00:47:47.780690 [info ] [MainThread]: Configuration:
+[0m00:47:47.781021 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m00:47:47.781185 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m00:47:47.781322 [info ] [MainThread]: Required dependencies:
+[0m00:47:47.781530 [debug] [MainThread]: Executing "git --help"
+[0m00:47:47.792433 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:47:47.793168 [debug] [MainThread]: STDERR: "b''"
+[0m00:47:47.793385 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:47:47.793572 [info ] [MainThread]: Connection:
+[0m00:47:47.793771 [info ] [MainThread]:   database: treez_scd2
+[0m00:47:47.793908 [info ] [MainThread]:   schema: main
+[0m00:47:47.794044 [info ] [MainThread]:   path: outputs/treez_scd2.duckdb
+[0m00:47:47.794170 [info ] [MainThread]:   config_options: None
+[0m00:47:47.794296 [info ] [MainThread]:   extensions: None
+[0m00:47:47.794419 [info ] [MainThread]:   settings: {}
+[0m00:47:47.794541 [info ] [MainThread]:   external_root: .
+[0m00:47:47.794661 [info ] [MainThread]:   use_credential_provider: None
+[0m00:47:47.794780 [info ] [MainThread]:   attach: None
+[0m00:47:47.794893 [info ] [MainThread]:   filesystems: None
+[0m00:47:47.795018 [info ] [MainThread]:   remote: None
+[0m00:47:47.795138 [info ] [MainThread]:   plugins: None
+[0m00:47:47.795258 [info ] [MainThread]:   disable_transactions: False
+[0m00:47:47.795697 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:47:47.849479 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m00:47:47.873871 [debug] [MainThread]: Using duckdb connection "debug"
+[0m00:47:47.874136 [debug] [MainThread]: On debug: select 1 as id
+[0m00:47:47.874404 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:47:47.882773 [debug] [MainThread]: SQL status: OK in 0.008 seconds
+[0m00:47:47.883351 [debug] [MainThread]: On debug: Close
+[0m00:47:47.883563 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m00:47:47.883737 [info ] [MainThread]: [32mAll checks passed![0m
+[0m00:47:47.885723 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.31603917, "process_in_blocks": "0", "process_kernel_time": 0.156619, "process_mem_max_rss": "160956416", "process_out_blocks": "0", "process_user_time": 1.068291}
+[0m00:47:47.886023 [debug] [MainThread]: Command `dbt debug` succeeded at 00:47:47.885960 after 0.32 seconds
+[0m00:47:47.886216 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m00:47:47.886438 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc29350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cd9cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cce7f00>]}
+[0m00:47:47.886690 [debug] [MainThread]: Flushing usage events
+[0m00:47:47.990688 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:47:50.632461 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c8c8590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10de36850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10de36ad0>]}
+
+
+============================== 00:47:50.636045 | 5a1dc99c-115a-45a3-9ba0-e38e81510248 ==============================
+[0m00:47:50.636045 [info ] [MainThread]: Running with dbt=1.12.0
+[0m00:47:50.636484 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'log_path': '/Users/varshinis/Projects/Treez assignment/logs', 'introspect': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'debug': 'False', 'hints_enabled': 'True', 'no_print': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'profiles_dir': '.', 'log_cache_events': 'False', 'warn_error': 'None', 'invocation_command': 'dbt build --profiles-dir .', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'static_parser': 'True', 'quiet': 'False', 'fail_fast': 'False', 'indirect_selection': 'eager'}
+[0m00:47:50.792270 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10deb1a70>]}
+[0m00:47:50.830369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aa77350>]}
+[0m00:47:50.831846 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:47:50.892625 [debug] [MainThread]: checksum: a6594999cf44307f700ebbfc1a5829b224ab74dd00d5140f2ce2e72e40d7befd, vars: {}, profile: treez_profile, target: dev, version: 1.12.0
+[0m00:47:50.893213 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m00:47:50.893448 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e081550>]}
+[0m00:47:51.847270 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ec9ec60>]}
+[0m00:47:51.917812 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:47:51.921057 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:47:51.935409 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:47:51.951491 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f256f90>]}
+[0m00:47:51.951820 [info ] [MainThread]: Found 7 models, 5 data tests, 4 sources, 486 macros
+[0m00:47:51.953634 [info ] [MainThread]: 
+[0m00:47:51.953851 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m00:47:51.954005 [info ] [MainThread]: 
+[0m00:47:51.954377 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m00:47:51.958019 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_treez_scd2'
+[0m00:47:51.986572 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2"
+[0m00:47:51.986829 [debug] [ThreadPool]: On list_treez_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"treez_scd2"'
+    
+  
+  
+[0m00:47:51.986994 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:47:51.995139 [debug] [ThreadPool]: SQL status: OK in 0.008 seconds
+[0m00:47:51.995884 [debug] [ThreadPool]: On list_treez_scd2: Close
+[0m00:47:51.996305 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_treez_scd2, now create_treez_scd2_main)
+[0m00:47:51.996578 [debug] [ThreadPool]: Creating schema "database: "treez_scd2"
+schema: "main"
+"
+[0m00:47:52.000339 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:47:52.000533 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='treez_scd2'
+        and type='sqlite'
+    
+  
+[0m00:47:52.000689 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:47:52.001145 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:47:52.002127 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:47:52.002300 [debug] [ThreadPool]: On create_treez_scd2_main: BEGIN
+[0m00:47:52.002539 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:47:52.002678 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:47:52.002815 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+    
+        create schema if not exists "treez_scd2"."main"
+    
+[0m00:47:52.003063 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:47:52.003460 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:47:52.003618 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:47:52.003751 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:47:52.003943 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:47:52.004078 [debug] [ThreadPool]: On create_treez_scd2_main: Close
+[0m00:47:52.004939 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_treez_scd2_main, now list_treez_scd2_main)
+[0m00:47:52.007772 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:47:52.007937 [debug] [ThreadPool]: On list_treez_scd2_main: BEGIN
+[0m00:47:52.008068 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:47:52.008303 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:47:52.008435 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:47:52.008577 [debug] [ThreadPool]: On list_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2_main"} */
+select
+      'treez_scd2' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'treez_scd2'
+  
+[0m00:47:52.010520 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m00:47:52.011155 [debug] [ThreadPool]: On list_treez_scd2_main: ROLLBACK
+[0m00:47:52.011960 [debug] [ThreadPool]: Failed to rollback 'list_treez_scd2_main'
+[0m00:47:52.012129 [debug] [ThreadPool]: On list_treez_scd2_main: Close
+[0m00:47:52.012443 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f4fe5b0>]}
+[0m00:47:52.012712 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:47:52.012865 [debug] [MainThread]: On master: BEGIN
+[0m00:47:52.012994 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:47:52.013228 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:47:52.013371 [debug] [MainThread]: On master: COMMIT
+[0m00:47:52.013499 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:47:52.013624 [debug] [MainThread]: On master: COMMIT
+[0m00:47:52.013804 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:47:52.013948 [debug] [MainThread]: On master: Close
+[0m00:47:52.015664 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_events
+[0m00:47:52.015956 [info ] [Thread-1 (]: 1 of 12 START sql view model main.stg_order_events ............................. [RUN]
+[0m00:47:52.016199 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_treez_scd2_main, now model.treez_dbt.stg_order_events)
+[0m00:47:52.016514 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_events
+[0m00:47:52.020447 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_events"
+[0m00:47:52.021104 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_events
+[0m00:47:52.039150 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_events"
+[0m00:47:52.039933 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:47:52.040151 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: BEGIN
+[0m00:47:52.040328 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.040691 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.040863 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:47:52.041037 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_events__dbt_tmp" as (
+    with raw_events as (
+    select * from 'data/order_events.csv'
+)
+select
+    order_id,
+    store_id,
+    customer_id,
+    cast(event_seq as integer) as event_seq,
+    coalesce(
+        try_cast(event_ts as timestamp),
+        strptime(event_ts, '%m/%d/%Y %H:%M')
+    ) as event_at,
+    op as operation,
+    lower(trim(order_status)) as order_status
+from raw_events
+  );
+
+[0m00:47:52.050312 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m00:47:52.053653 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:47:52.053865 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+alter view "treez_scd2"."main"."stg_order_events__dbt_tmp" rename to "stg_order_events"
+[0m00:47:52.054591 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:47:52.062035 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:47:52.062257 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:47:52.062433 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:47:52.062953 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.065680 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:47:52.065897 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_events__dbt_backup" cascade
+    
+[0m00:47:52.066182 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.067544 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: Close
+[0m00:47:52.068716 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f2a1a90>]}
+[0m00:47:52.069087 [info ] [Thread-1 (]: 1 of 12 OK created sql view model main.stg_order_events ........................ [[32mOK[0m in 0.05s]
+[0m00:47:52.069402 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_events
+[0m00:47:52.069615 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_products
+[0m00:47:52.069952 [info ] [Thread-1 (]: 2 of 12 START sql view model main.stg_products ................................. [RUN]
+[0m00:47:52.070308 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_events, now model.treez_dbt.stg_products)
+[0m00:47:52.070523 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_products
+[0m00:47:52.071557 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_products"
+[0m00:47:52.071918 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_products
+[0m00:47:52.073340 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_products"
+[0m00:47:52.073824 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:47:52.074000 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: BEGIN
+[0m00:47:52.074160 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.074431 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.074590 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:47:52.074752 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+  
+  create view "treez_scd2"."main"."stg_products__dbt_tmp" as (
+    select
+    product_id,
+    product_name,
+    category,
+    cast(base_price as double) as base_price,
+    cast(is_active as boolean) as is_active
+from 'data/products.csv'
+  );
+
+[0m00:47:52.076269 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:47:52.077400 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:47:52.077583 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+alter view "treez_scd2"."main"."stg_products__dbt_tmp" rename to "stg_products"
+[0m00:47:52.077846 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.078543 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:47:52.078716 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:47:52.078876 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:47:52.079193 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.079949 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:47:52.080134 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+      drop view if exists "treez_scd2"."main"."stg_products__dbt_backup" cascade
+    
+[0m00:47:52.080393 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.081013 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: Close
+[0m00:47:52.081301 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f721860>]}
+[0m00:47:52.081628 [info ] [Thread-1 (]: 2 of 12 OK created sql view model main.stg_products ............................ [[32mOK[0m in 0.01s]
+[0m00:47:52.081911 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_products
+[0m00:47:52.082108 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_stores
+[0m00:47:52.082429 [info ] [Thread-1 (]: 3 of 12 START sql view model main.stg_stores ................................... [RUN]
+[0m00:47:52.082789 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_products, now model.treez_dbt.stg_stores)
+[0m00:47:52.083044 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_stores
+[0m00:47:52.084118 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_stores"
+[0m00:47:52.084495 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_stores
+[0m00:47:52.085899 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_stores"
+[0m00:47:52.086246 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:47:52.086417 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: BEGIN
+[0m00:47:52.086571 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.086870 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.087027 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:47:52.087187 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+  
+  create view "treez_scd2"."main"."stg_stores__dbt_tmp" as (
+    select
+    store_id,
+    store_name,
+    state,
+    tenant_id
+from 'data/stores.csv'
+  );
+
+[0m00:47:52.088421 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:47:52.089749 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:47:52.089945 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+alter view "treez_scd2"."main"."stg_stores__dbt_tmp" rename to "stg_stores"
+[0m00:47:52.090255 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.091038 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:47:52.091216 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:47:52.091373 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:47:52.091720 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.092494 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:47:52.092680 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+      drop view if exists "treez_scd2"."main"."stg_stores__dbt_backup" cascade
+    
+[0m00:47:52.092948 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.093582 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: Close
+[0m00:47:52.093862 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f717390>]}
+[0m00:47:52.094179 [info ] [Thread-1 (]: 3 of 12 OK created sql view model main.stg_stores .............................. [[32mOK[0m in 0.01s]
+[0m00:47:52.094449 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_stores
+[0m00:47:52.094637 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_scd2
+[0m00:47:52.094902 [info ] [Thread-1 (]: 4 of 12 START sql table model main.dim_orders_scd2 ............................. [RUN]
+[0m00:47:52.095148 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_stores, now model.treez_dbt.dim_orders_scd2)
+[0m00:47:52.095331 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_scd2
+[0m00:47:52.096465 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.096933 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_scd2
+[0m00:47:52.108809 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.109365 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.109553 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: BEGIN
+[0m00:47:52.109719 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.110028 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.110190 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.110374 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_scd2__dbt_tmp"
+  
+    as (
+      with events as (
+    select * from "treez_scd2"."main"."stg_order_events"
+),
+scd2 as (
+    select
+        order_id,
+        store_id,
+        customer_id,
+        case when operation = 'd' then 'deleted' else order_status end as order_status,
+        event_at as valid_from,
+        lead(event_at) over (partition by order_id order by event_seq) as valid_to,
+        case 
+            when lead(event_at) over (partition by order_id order by event_seq) is null then true 
+            else false 
+        end as is_current
+    from events
+)
+select * from scd2
+    );
+  
+  
+[0m00:47:52.121103 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m00:47:52.122629 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.122843 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+alter table "treez_scd2"."main"."dim_orders_scd2__dbt_tmp" rename to "dim_orders_scd2"
+[0m00:47:52.123168 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.126695 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:47:52.126918 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.127083 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:47:52.127750 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.128770 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:47:52.129034 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_scd2__dbt_backup" cascade
+    
+[0m00:47:52.129332 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.130123 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: Close
+[0m00:47:52.130517 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f78e2d0>]}
+[0m00:47:52.130954 [info ] [Thread-1 (]: 4 of 12 OK created sql table model main.dim_orders_scd2 ........................ [[32mOK[0m in 0.04s]
+[0m00:47:52.131284 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_scd2
+[0m00:47:52.131512 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_items
+[0m00:47:52.131856 [info ] [Thread-1 (]: 5 of 12 START sql view model main.stg_order_items .............................. [RUN]
+[0m00:47:52.132181 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_scd2, now model.treez_dbt.stg_order_items)
+[0m00:47:52.132384 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_items
+[0m00:47:52.133795 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_items"
+[0m00:47:52.134175 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_items
+[0m00:47:52.135636 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_items"
+[0m00:47:52.135987 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:47:52.136155 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: BEGIN
+[0m00:47:52.136316 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.136590 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.136743 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:47:52.136927 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_items__dbt_tmp" as (
+    with raw_items as (
+    select * from 'data/order_items.csv'
+),
+products as (
+    select * from "treez_scd2"."main"."stg_products"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    i.product_id,
+    cast(i.quantity as integer) as quantity,
+    cast(regexp_replace(i.unit_price, '[\\$]', '') as double) as raw_unit_price,
+    case 
+        when cast(regexp_replace(i.unit_price, '[\\$]', '') as double) <= 0 
+        then p.base_price
+        else cast(regexp_replace(i.unit_price, '[\\$]', '') as double)
+    end as unit_price,
+    coalesce(cast(i.discount_amount as double), 0.0) as discount_amount
+from raw_items i
+left join products p on i.product_id = p.product_id
+  );
+
+[0m00:47:52.144160 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:47:52.145473 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:47:52.145670 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+alter view "treez_scd2"."main"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m00:47:52.145981 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.146709 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:47:52.146892 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:47:52.147051 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:47:52.147451 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.148259 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:47:52.148447 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_items__dbt_backup" cascade
+    
+[0m00:47:52.148719 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.149354 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: Close
+[0m00:47:52.149640 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f337af0>]}
+[0m00:47:52.149966 [info ] [Thread-1 (]: 5 of 12 OK created sql view model main.stg_order_items ......................... [[32mOK[0m in 0.02s]
+[0m00:47:52.150250 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_items
+[0m00:47:52.150442 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_current
+[0m00:47:52.150740 [info ] [Thread-1 (]: 6 of 12 START sql table model main.dim_orders_current .......................... [RUN]
+[0m00:47:52.150993 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_items, now model.treez_dbt.dim_orders_current)
+[0m00:47:52.151263 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_current
+[0m00:47:52.152313 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_current"
+[0m00:47:52.152674 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_current
+[0m00:47:52.154021 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_current"
+[0m00:47:52.154373 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:47:52.154547 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: BEGIN
+[0m00:47:52.154704 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.154981 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.155146 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:47:52.155316 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_current__dbt_tmp"
+  
+    as (
+      select
+    order_id,
+    store_id,
+    customer_id,
+    order_status,
+    valid_from as last_updated_at,
+    is_current
+from "treez_scd2"."main"."dim_orders_scd2"
+where is_current = true
+    );
+  
+  
+[0m00:47:52.156041 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:47:52.157401 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:47:52.157626 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+alter table "treez_scd2"."main"."dim_orders_current__dbt_tmp" rename to "dim_orders_current"
+[0m00:47:52.157950 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.158833 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:47:52.159020 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:47:52.159182 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:47:52.159655 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.160417 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:47:52.160606 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_current__dbt_backup" cascade
+    
+[0m00:47:52.160858 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.161475 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: Close
+[0m00:47:52.161745 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f793290>]}
+[0m00:47:52.162067 [info ] [Thread-1 (]: 6 of 12 OK created sql table model main.dim_orders_current ..................... [[32mOK[0m in 0.01s]
+[0m00:47:52.162342 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_current
+[0m00:47:52.162546 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:47:52.162800 [info ] [Thread-1 (]: 7 of 12 START test not_null_stg_order_items_order_id ........................... [RUN]
+[0m00:47:52.163106 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_current, now test.treez_dbt.not_null_stg_order_items_order_id.2063801f96)
+[0m00:47:52.163311 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:47:52.172063 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:47:52.172602 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:47:52.183664 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:47:52.184166 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:47:52.184354 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: BEGIN
+[0m00:47:52.184524 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.184850 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.185015 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:47:52.185194 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "treez_scd2"."main"."stg_order_items"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:47:52.193323 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:47:52.195821 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: ROLLBACK
+[0m00:47:52.196283 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_id.2063801f96'
+[0m00:47:52.196475 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: Close
+[0m00:47:52.196844 [info ] [Thread-1 (]: 7 of 12 PASS not_null_stg_order_items_order_id ................................. [[32mPASS[0m in 0.03s]
+[0m00:47:52.197144 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:47:52.197351 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:47:52.197611 [info ] [Thread-1 (]: 8 of 12 START test not_null_stg_order_items_order_item_id ...................... [RUN]
+[0m00:47:52.197901 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_id.2063801f96, now test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35)
+[0m00:47:52.198097 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:47:52.201932 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:47:52.202351 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:47:52.203281 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:47:52.203644 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:47:52.203815 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: BEGIN
+[0m00:47:52.203974 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.204292 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.204449 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:47:52.204615 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_item_id
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:47:52.211779 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:47:52.212618 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: ROLLBACK
+[0m00:47:52.212970 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35'
+[0m00:47:52.213143 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: Close
+[0m00:47:52.213459 [info ] [Thread-1 (]: 8 of 12 PASS not_null_stg_order_items_order_item_id ............................ [[32mPASS[0m in 0.02s]
+[0m00:47:52.213738 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:47:52.213940 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:47:52.214199 [info ] [Thread-1 (]: 9 of 12 START test not_null_stg_order_items_quantity ........................... [RUN]
+[0m00:47:52.214477 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35, now test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7)
+[0m00:47:52.214675 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:47:52.218500 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:47:52.218909 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:47:52.219794 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:47:52.220134 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:47:52.220313 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: BEGIN
+[0m00:47:52.220474 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.220770 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.220930 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:47:52.221102 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select quantity
+from "treez_scd2"."main"."stg_order_items"
+where quantity is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:47:52.228248 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:47:52.229043 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: ROLLBACK
+[0m00:47:52.229372 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7'
+[0m00:47:52.229542 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: Close
+[0m00:47:52.229838 [info ] [Thread-1 (]: 9 of 12 PASS not_null_stg_order_items_quantity ................................. [[32mPASS[0m in 0.02s]
+[0m00:47:52.230111 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:47:52.230301 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:47:52.230526 [info ] [Thread-1 (]: 10 of 12 START test not_null_stg_order_items_unit_price ........................ [RUN]
+[0m00:47:52.230774 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7, now test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9)
+[0m00:47:52.230956 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:47:52.234987 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:47:52.235404 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:47:52.236267 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:47:52.236599 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:47:52.236768 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: BEGIN
+[0m00:47:52.236939 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.237231 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.237391 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:47:52.237569 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select unit_price
+from "treez_scd2"."main"."stg_order_items"
+where unit_price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:47:52.244962 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:47:52.245792 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: ROLLBACK
+[0m00:47:52.246161 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9'
+[0m00:47:52.246338 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: Close
+[0m00:47:52.246650 [info ] [Thread-1 (]: 10 of 12 PASS not_null_stg_order_items_unit_price .............................. [[32mPASS[0m in 0.02s]
+[0m00:47:52.246928 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:47:52.247124 [debug] [Thread-1 (]: Began running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:47:52.247348 [info ] [Thread-1 (]: 11 of 12 START test unique_stg_order_items_order_item_id ....................... [RUN]
+[0m00:47:52.247589 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9, now test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108)
+[0m00:47:52.247771 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:47:52.252929 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:47:52.253359 [debug] [Thread-1 (]: Began executing node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:47:52.254245 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:47:52.254601 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:47:52.254773 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: BEGIN
+[0m00:47:52.254932 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.255211 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.255364 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:47:52.255535 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_item_id as unique_field,
+    count(*) as n_records
+
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is not null
+group by order_item_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:47:52.262998 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:47:52.263860 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: ROLLBACK
+[0m00:47:52.264219 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108'
+[0m00:47:52.264411 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: Close
+[0m00:47:52.264717 [info ] [Thread-1 (]: 11 of 12 PASS unique_stg_order_items_order_item_id ............................. [[32mPASS[0m in 0.02s]
+[0m00:47:52.264993 [debug] [Thread-1 (]: Finished running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:47:52.265515 [debug] [Thread-1 (]: Began running node model.treez_dbt.fct_order_items
+[0m00:47:52.265899 [info ] [Thread-1 (]: 12 of 12 START sql table model main.fct_order_items ............................ [RUN]
+[0m00:47:52.266218 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108, now model.treez_dbt.fct_order_items)
+[0m00:47:52.266456 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.fct_order_items
+[0m00:47:52.267700 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.fct_order_items"
+[0m00:47:52.268062 [debug] [Thread-1 (]: Began executing node model.treez_dbt.fct_order_items
+[0m00:47:52.269483 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.fct_order_items"
+[0m00:47:52.269816 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:47:52.269985 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: BEGIN
+[0m00:47:52.270140 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:47:52.270424 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.270579 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:47:52.270756 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."fct_order_items__dbt_tmp"
+  
+    as (
+      with items as (
+    select * from "treez_scd2"."main"."stg_order_items"
+),
+orders as (
+    select * from "treez_scd2"."main"."dim_orders_current"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    o.store_id,
+    o.customer_id,
+    i.product_id,
+    i.quantity,
+    i.unit_price,
+    i.discount_amount,
+    (i.quantity * i.unit_price - i.discount_amount) as net_revenue,
+    o.order_status as current_order_status
+from items i
+join orders o on i.order_id = o.order_id
+    );
+  
+  
+[0m00:47:52.278893 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:47:52.280304 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:47:52.280508 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+alter table "treez_scd2"."main"."fct_order_items__dbt_tmp" rename to "fct_order_items"
+[0m00:47:52.280862 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.281716 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:47:52.281900 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:47:52.282062 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:47:52.282648 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.283546 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:47:52.283742 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+      drop table if exists "treez_scd2"."main"."fct_order_items__dbt_backup" cascade
+    
+[0m00:47:52.284043 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:47:52.284701 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: Close
+[0m00:47:52.285010 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '5a1dc99c-115a-45a3-9ba0-e38e81510248', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f869a90>]}
+[0m00:47:52.285373 [info ] [Thread-1 (]: 12 of 12 OK created sql table model main.fct_order_items ....................... [[32mOK[0m in 0.02s]
+[0m00:47:52.285653 [debug] [Thread-1 (]: Finished running node model.treez_dbt.fct_order_items
+[0m00:47:52.286484 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:47:52.286659 [debug] [MainThread]: On master: BEGIN
+[0m00:47:52.286801 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:47:52.287038 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:47:52.287179 [debug] [MainThread]: On master: COMMIT
+[0m00:47:52.287310 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:47:52.287433 [debug] [MainThread]: On master: COMMIT
+[0m00:47:52.287639 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:47:52.287774 [debug] [MainThread]: On master: Close
+[0m00:47:52.287971 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:47:52.288108 [debug] [MainThread]: Connection 'model.treez_dbt.fct_order_items' was properly closed.
+[0m00:47:52.288307 [info ] [MainThread]: 
+[0m00:47:52.288475 [info ] [MainThread]: Finished running 3 table models, 5 data tests, 4 view models in 0 hours 0 minutes and 0.33 seconds (0.33s).
+[0m00:47:52.289536 [debug] [MainThread]: Command end result
+[0m00:47:52.312297 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:47:52.314140 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:47:52.315698 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:47:52.320453 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/varshinis/Projects/Treez assignment/target/run_results.json
+[0m00:47:52.320633 [info ] [MainThread]: 
+[0m00:47:52.320831 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m00:47:52.320989 [info ] [MainThread]: 
+[0m00:47:52.321164 [info ] [MainThread]: Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=12
+[0m00:47:52.323773 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.7520468, "process_in_blocks": "0", "process_kernel_time": 0.216385, "process_mem_max_rss": "222789632", "process_out_blocks": "0", "process_user_time": 2.440466}
+[0m00:47:52.324070 [debug] [MainThread]: Command `dbt build` succeeded at 00:47:52.324013 after 1.75 seconds
+[0m00:47:52.324300 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c5ec290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f86a930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f86bb90>]}
+[0m00:47:52.324513 [debug] [MainThread]: Flushing usage events
+[0m00:47:52.444636 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:48:25.945579 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cd18590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e286850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e286ad0>]}
+
+
+============================== 00:48:25.949597 | 3a389201-1915-494a-b830-439c3826e827 ==============================
+[0m00:48:25.949597 [info ] [MainThread]: Running with dbt=1.12.0
+[0m00:48:25.950017 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'log_format': 'default', 'warn_error': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'introspect': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'write_json': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt build --profiles-dir .', 'profiles_dir': '.', 'empty': 'False', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'version_check': 'True', 'hints_enabled': 'True', 'no_print': 'None', 'fail_fast': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': '/Users/varshinis/Projects/Treez assignment/logs', 'printer_width': '80'}
+[0m00:48:26.101624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e2fda70>]}
+[0m00:48:26.140165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aecf350>]}
+[0m00:48:26.143980 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:48:26.209568 [debug] [MainThread]: checksum: a6594999cf44307f700ebbfc1a5829b224ab74dd00d5140f2ce2e72e40d7befd, vars: {}, profile: treez_profile, target: dev, version: 1.12.0
+[0m00:48:26.317732 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m00:48:26.318041 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m00:48:26.318208 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m00:48:26.325344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e92ce50>]}
+[0m00:48:26.418328 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:48:26.421541 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:48:26.436330 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:48:26.474592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ea5a210>]}
+[0m00:48:26.474989 [info ] [MainThread]: Found 7 models, 5 data tests, 4 sources, 486 macros
+[0m00:48:26.476765 [info ] [MainThread]: 
+[0m00:48:26.476974 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m00:48:26.477124 [info ] [MainThread]: 
+[0m00:48:26.477455 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m00:48:26.481007 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_treez_scd2'
+[0m00:48:26.518423 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2"
+[0m00:48:26.518738 [debug] [ThreadPool]: On list_treez_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"treez_scd2"'
+    
+  
+  
+[0m00:48:26.518921 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:48:26.528523 [debug] [ThreadPool]: SQL status: OK in 0.010 seconds
+[0m00:48:26.529358 [debug] [ThreadPool]: On list_treez_scd2: Close
+[0m00:48:26.529818 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_treez_scd2, now create_treez_scd2_main)
+[0m00:48:26.530087 [debug] [ThreadPool]: Creating schema "database: "treez_scd2"
+schema: "main"
+"
+[0m00:48:26.534074 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:48:26.534298 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='treez_scd2'
+        and type='sqlite'
+    
+  
+[0m00:48:26.534455 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:48:26.535010 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m00:48:26.535656 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:48:26.535815 [debug] [ThreadPool]: On create_treez_scd2_main: BEGIN
+[0m00:48:26.536027 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:48:26.536155 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:48:26.536284 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+    
+        create schema if not exists "treez_scd2"."main"
+    
+[0m00:48:26.536519 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:48:26.536900 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:48:26.537053 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:48:26.537185 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:48:26.537370 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:48:26.537506 [debug] [ThreadPool]: On create_treez_scd2_main: Close
+[0m00:48:26.538450 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_treez_scd2_main, now list_treez_scd2_main)
+[0m00:48:26.541280 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:48:26.541445 [debug] [ThreadPool]: On list_treez_scd2_main: BEGIN
+[0m00:48:26.541595 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:48:26.541847 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:48:26.541975 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:48:26.542111 [debug] [ThreadPool]: On list_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2_main"} */
+select
+      'treez_scd2' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'treez_scd2'
+  
+[0m00:48:26.544245 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m00:48:26.544918 [debug] [ThreadPool]: On list_treez_scd2_main: ROLLBACK
+[0m00:48:26.545768 [debug] [ThreadPool]: Failed to rollback 'list_treez_scd2_main'
+[0m00:48:26.545929 [debug] [ThreadPool]: On list_treez_scd2_main: Close
+[0m00:48:26.546755 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eaca270>]}
+[0m00:48:26.547037 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:48:26.547185 [debug] [MainThread]: On master: BEGIN
+[0m00:48:26.547314 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:48:26.547597 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:48:26.547726 [debug] [MainThread]: On master: COMMIT
+[0m00:48:26.547854 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:48:26.547977 [debug] [MainThread]: On master: COMMIT
+[0m00:48:26.548157 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:48:26.548294 [debug] [MainThread]: On master: Close
+[0m00:48:26.550039 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_events
+[0m00:48:26.550322 [info ] [Thread-1 (]: 1 of 12 START sql view model main.stg_order_events ............................. [RUN]
+[0m00:48:26.550565 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_treez_scd2_main, now model.treez_dbt.stg_order_events)
+[0m00:48:26.550740 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_events
+[0m00:48:26.554642 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_events"
+[0m00:48:26.555066 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_events
+[0m00:48:26.573026 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_events"
+[0m00:48:26.573458 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.573645 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: BEGIN
+[0m00:48:26.573814 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.574149 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.574308 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.574494 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_events__dbt_tmp" as (
+    with raw_events as (
+    select * from 'data/order_events.csv'
+)
+select
+    order_id,
+    store_id,
+    customer_id,
+    cast(event_seq as integer) as event_seq,
+    coalesce(
+        try_cast(event_ts as timestamp),
+        strptime(event_ts, '%m/%d/%Y %H:%M')
+    ) as event_at,
+    op as operation,
+    lower(trim(order_status)) as order_status
+from raw_events
+  );
+
+[0m00:48:26.584447 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m00:48:26.588053 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.588294 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+alter view "treez_scd2"."main"."stg_order_events" rename to "stg_order_events__dbt_backup"
+[0m00:48:26.588656 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.589782 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.589969 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+alter view "treez_scd2"."main"."stg_order_events__dbt_tmp" rename to "stg_order_events"
+[0m00:48:26.590254 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.598634 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:48:26.598840 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.599004 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:48:26.599607 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.602675 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:48:26.602890 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_events__dbt_backup" cascade
+    
+[0m00:48:26.603300 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.604740 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: Close
+[0m00:48:26.605967 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ef1d7e0>]}
+[0m00:48:26.606345 [info ] [Thread-1 (]: 1 of 12 OK created sql view model main.stg_order_events ........................ [[32mOK[0m in 0.05s]
+[0m00:48:26.606656 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_events
+[0m00:48:26.606867 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_products
+[0m00:48:26.607196 [info ] [Thread-1 (]: 2 of 12 START sql view model main.stg_products ................................. [RUN]
+[0m00:48:26.607537 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_events, now model.treez_dbt.stg_products)
+[0m00:48:26.607769 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_products
+[0m00:48:26.608826 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_products"
+[0m00:48:26.609230 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_products
+[0m00:48:26.610698 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_products"
+[0m00:48:26.611060 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.611230 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: BEGIN
+[0m00:48:26.611396 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.611715 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.611873 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.612045 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+  
+  create view "treez_scd2"."main"."stg_products__dbt_tmp" as (
+    select
+    product_id,
+    product_name,
+    category,
+    cast(base_price as double) as base_price,
+    cast(is_active as boolean) as is_active
+from 'data/products.csv'
+  );
+
+[0m00:48:26.613869 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m00:48:26.615105 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.615289 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+alter view "treez_scd2"."main"."stg_products" rename to "stg_products__dbt_backup"
+[0m00:48:26.615571 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.616567 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.616749 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+alter view "treez_scd2"."main"."stg_products__dbt_tmp" rename to "stg_products"
+[0m00:48:26.617000 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.617797 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:48:26.617976 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.618135 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:48:26.618494 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.619349 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:48:26.619538 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+      drop view if exists "treez_scd2"."main"."stg_products__dbt_backup" cascade
+    
+[0m00:48:26.619881 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.620559 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: Close
+[0m00:48:26.620858 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10eabaa50>]}
+[0m00:48:26.621195 [info ] [Thread-1 (]: 2 of 12 OK created sql view model main.stg_products ............................ [[32mOK[0m in 0.01s]
+[0m00:48:26.621645 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_products
+[0m00:48:26.621895 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_stores
+[0m00:48:26.622204 [info ] [Thread-1 (]: 3 of 12 START sql view model main.stg_stores ................................... [RUN]
+[0m00:48:26.622509 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_products, now model.treez_dbt.stg_stores)
+[0m00:48:26.622698 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_stores
+[0m00:48:26.623782 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_stores"
+[0m00:48:26.624148 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_stores
+[0m00:48:26.625538 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_stores"
+[0m00:48:26.625872 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.626039 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: BEGIN
+[0m00:48:26.626198 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.626486 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.626635 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.626795 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+  
+  create view "treez_scd2"."main"."stg_stores__dbt_tmp" as (
+    select
+    store_id,
+    store_name,
+    state,
+    tenant_id
+from 'data/stores.csv'
+  );
+
+[0m00:48:26.628058 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:48:26.629199 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.629385 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+alter view "treez_scd2"."main"."stg_stores" rename to "stg_stores__dbt_backup"
+[0m00:48:26.629662 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.630786 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.631008 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+alter view "treez_scd2"."main"."stg_stores__dbt_tmp" rename to "stg_stores"
+[0m00:48:26.631341 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.632243 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:48:26.632429 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.632589 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:48:26.632950 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.633755 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:48:26.633939 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+      drop view if exists "treez_scd2"."main"."stg_stores__dbt_backup" cascade
+    
+[0m00:48:26.634273 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.634905 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: Close
+[0m00:48:26.635183 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ef871d0>]}
+[0m00:48:26.635509 [info ] [Thread-1 (]: 3 of 12 OK created sql view model main.stg_stores .............................. [[32mOK[0m in 0.01s]
+[0m00:48:26.635781 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_stores
+[0m00:48:26.635976 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_scd2
+[0m00:48:26.636239 [info ] [Thread-1 (]: 4 of 12 START sql table model main.dim_orders_scd2 ............................. [RUN]
+[0m00:48:26.636479 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_stores, now model.treez_dbt.dim_orders_scd2)
+[0m00:48:26.636657 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_scd2
+[0m00:48:26.637687 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.638021 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_scd2
+[0m00:48:26.650146 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.650622 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.650802 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: BEGIN
+[0m00:48:26.650967 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.651313 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.651475 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.651662 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_scd2__dbt_tmp"
+  
+    as (
+      with events as (
+    select * from "treez_scd2"."main"."stg_order_events"
+),
+scd2 as (
+    select
+        order_id,
+        store_id,
+        customer_id,
+        case when operation = 'd' then 'deleted' else order_status end as order_status,
+        event_at as valid_from,
+        lead(event_at) over (partition by order_id order by event_seq) as valid_to,
+        case 
+            when lead(event_at) over (partition by order_id order by event_seq) is null then true 
+            else false 
+        end as is_current
+    from events
+)
+select * from scd2
+    );
+  
+  
+[0m00:48:26.663341 [debug] [Thread-1 (]: SQL status: OK in 0.011 seconds
+[0m00:48:26.666880 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.667091 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_scd2'
+  
+[0m00:48:26.667547 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.668223 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.668405 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_scd2'
+  
+[0m00:48:26.668863 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.670339 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.670537 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+alter table "treez_scd2"."main"."dim_orders_scd2" rename to "dim_orders_scd2__dbt_backup"
+[0m00:48:26.670853 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.671887 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.672066 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+alter table "treez_scd2"."main"."dim_orders_scd2__dbt_tmp" rename to "dim_orders_scd2"
+[0m00:48:26.672329 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.675376 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:48:26.675566 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.675731 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:48:26.676357 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.677184 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:48:26.677362 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_scd2__dbt_backup" cascade
+    
+[0m00:48:26.677740 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.678379 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: Close
+[0m00:48:26.678703 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ef6a850>]}
+[0m00:48:26.679062 [info ] [Thread-1 (]: 4 of 12 OK created sql table model main.dim_orders_scd2 ........................ [[32mOK[0m in 0.04s]
+[0m00:48:26.679348 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_scd2
+[0m00:48:26.679551 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_items
+[0m00:48:26.680029 [info ] [Thread-1 (]: 5 of 12 START sql view model main.stg_order_items .............................. [RUN]
+[0m00:48:26.680321 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_scd2, now model.treez_dbt.stg_order_items)
+[0m00:48:26.680603 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_items
+[0m00:48:26.681920 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_items"
+[0m00:48:26.682329 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_items
+[0m00:48:26.683746 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_items"
+[0m00:48:26.684089 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.684257 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: BEGIN
+[0m00:48:26.684419 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.684732 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.684886 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.685069 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_items__dbt_tmp" as (
+    with raw_items as (
+    select * from 'data/order_items.csv'
+),
+products as (
+    select * from "treez_scd2"."main"."stg_products"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    i.product_id,
+    cast(i.quantity as integer) as quantity,
+    cast(regexp_replace(i.unit_price, '[\\$]', '') as double) as raw_unit_price,
+    case 
+        when cast(regexp_replace(i.unit_price, '[\\$]', '') as double) <= 0 
+        then p.base_price
+        else cast(regexp_replace(i.unit_price, '[\\$]', '') as double)
+    end as unit_price,
+    coalesce(cast(i.discount_amount as double), 0.0) as discount_amount
+from raw_items i
+left join products p on i.product_id = p.product_id
+  );
+
+[0m00:48:26.692302 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:48:26.693461 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.693648 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+alter view "treez_scd2"."main"."stg_order_items" rename to "stg_order_items__dbt_backup"
+[0m00:48:26.693934 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.694912 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.695096 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+alter view "treez_scd2"."main"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m00:48:26.695352 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.696121 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:48:26.696300 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.696454 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:48:26.696801 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.697787 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:48:26.698024 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_items__dbt_backup" cascade
+    
+[0m00:48:26.698420 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.699132 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: Close
+[0m00:48:26.699450 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f012ed0>]}
+[0m00:48:26.699793 [info ] [Thread-1 (]: 5 of 12 OK created sql view model main.stg_order_items ......................... [[32mOK[0m in 0.02s]
+[0m00:48:26.700077 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_items
+[0m00:48:26.700272 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_current
+[0m00:48:26.700569 [info ] [Thread-1 (]: 6 of 12 START sql table model main.dim_orders_current .......................... [RUN]
+[0m00:48:26.700918 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_items, now model.treez_dbt.dim_orders_current)
+[0m00:48:26.701150 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_current
+[0m00:48:26.702233 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_current"
+[0m00:48:26.702619 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_current
+[0m00:48:26.704016 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_current"
+[0m00:48:26.704357 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.704529 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: BEGIN
+[0m00:48:26.704701 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.704999 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.705152 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.705318 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_current__dbt_tmp"
+  
+    as (
+      select
+    order_id,
+    store_id,
+    customer_id,
+    order_status,
+    valid_from as last_updated_at,
+    is_current
+from "treez_scd2"."main"."dim_orders_scd2"
+where is_current = true
+    );
+  
+  
+[0m00:48:26.706029 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:48:26.706591 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.706771 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_current'
+  
+[0m00:48:26.707134 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.707756 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.707959 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_current'
+  
+[0m00:48:26.708373 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.709512 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.709700 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+alter table "treez_scd2"."main"."dim_orders_current" rename to "dim_orders_current__dbt_backup"
+[0m00:48:26.709969 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.710946 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.711130 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+alter table "treez_scd2"."main"."dim_orders_current__dbt_tmp" rename to "dim_orders_current"
+[0m00:48:26.711383 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.712239 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:48:26.712422 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.712584 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:48:26.713117 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.713875 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:48:26.714054 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_current__dbt_backup" cascade
+    
+[0m00:48:26.714430 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.715050 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: Close
+[0m00:48:26.715345 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e522b30>]}
+[0m00:48:26.715678 [info ] [Thread-1 (]: 6 of 12 OK created sql table model main.dim_orders_current ..................... [[32mOK[0m in 0.01s]
+[0m00:48:26.715961 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_current
+[0m00:48:26.716162 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:48:26.716386 [info ] [Thread-1 (]: 7 of 12 START test not_null_stg_order_items_order_id ........................... [RUN]
+[0m00:48:26.716624 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_current, now test.treez_dbt.not_null_stg_order_items_order_id.2063801f96)
+[0m00:48:26.716808 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:48:26.725288 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:48:26.725747 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:48:26.736603 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:48:26.737066 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:48:26.737257 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: BEGIN
+[0m00:48:26.737419 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.737766 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.737928 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:48:26.738095 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "treez_scd2"."main"."stg_order_items"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:48:26.745445 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:48:26.747920 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: ROLLBACK
+[0m00:48:26.748395 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_id.2063801f96'
+[0m00:48:26.748586 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: Close
+[0m00:48:26.748958 [info ] [Thread-1 (]: 7 of 12 PASS not_null_stg_order_items_order_id ................................. [[32mPASS[0m in 0.03s]
+[0m00:48:26.749251 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:48:26.749449 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:48:26.749690 [info ] [Thread-1 (]: 8 of 12 START test not_null_stg_order_items_order_item_id ...................... [RUN]
+[0m00:48:26.749955 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_id.2063801f96, now test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35)
+[0m00:48:26.750144 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:48:26.754267 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:48:26.754751 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:48:26.755675 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:48:26.756017 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:48:26.756190 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: BEGIN
+[0m00:48:26.756346 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.756673 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.756833 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:48:26.757000 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_item_id
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:48:26.764349 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:48:26.765312 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: ROLLBACK
+[0m00:48:26.765690 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35'
+[0m00:48:26.765865 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: Close
+[0m00:48:26.766198 [info ] [Thread-1 (]: 8 of 12 PASS not_null_stg_order_items_order_item_id ............................ [[32mPASS[0m in 0.02s]
+[0m00:48:26.766480 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:48:26.766675 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:48:26.766901 [info ] [Thread-1 (]: 9 of 12 START test not_null_stg_order_items_quantity ........................... [RUN]
+[0m00:48:26.767126 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35, now test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7)
+[0m00:48:26.767303 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:48:26.771075 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:48:26.771475 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:48:26.772338 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:48:26.772665 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:48:26.772836 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: BEGIN
+[0m00:48:26.772989 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.773286 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.773442 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:48:26.773605 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select quantity
+from "treez_scd2"."main"."stg_order_items"
+where quantity is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:48:26.780974 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:48:26.781925 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: ROLLBACK
+[0m00:48:26.782311 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7'
+[0m00:48:26.782493 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: Close
+[0m00:48:26.782822 [info ] [Thread-1 (]: 9 of 12 PASS not_null_stg_order_items_quantity ................................. [[32mPASS[0m in 0.02s]
+[0m00:48:26.783101 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:48:26.783297 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:48:26.783535 [info ] [Thread-1 (]: 10 of 12 START test not_null_stg_order_items_unit_price ........................ [RUN]
+[0m00:48:26.783786 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7, now test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9)
+[0m00:48:26.783968 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:48:26.787709 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:48:26.788352 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:48:26.789360 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:48:26.789773 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:48:26.789959 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: BEGIN
+[0m00:48:26.790119 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.790436 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.790604 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:48:26.790776 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select unit_price
+from "treez_scd2"."main"."stg_order_items"
+where unit_price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:48:26.798614 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:48:26.799632 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: ROLLBACK
+[0m00:48:26.800040 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9'
+[0m00:48:26.800226 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: Close
+[0m00:48:26.800571 [info ] [Thread-1 (]: 10 of 12 PASS not_null_stg_order_items_unit_price .............................. [[32mPASS[0m in 0.02s]
+[0m00:48:26.800860 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:48:26.801057 [debug] [Thread-1 (]: Began running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:48:26.801287 [info ] [Thread-1 (]: 11 of 12 START test unique_stg_order_items_order_item_id ....................... [RUN]
+[0m00:48:26.801549 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9, now test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108)
+[0m00:48:26.801736 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:48:26.806924 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:48:26.807349 [debug] [Thread-1 (]: Began executing node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:48:26.808273 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:48:26.808621 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:48:26.808795 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: BEGIN
+[0m00:48:26.808952 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.809255 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.809412 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:48:26.809582 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_item_id as unique_field,
+    count(*) as n_records
+
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is not null
+group by order_item_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:48:26.817584 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:48:26.818546 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: ROLLBACK
+[0m00:48:26.818944 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108'
+[0m00:48:26.819125 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: Close
+[0m00:48:26.819460 [info ] [Thread-1 (]: 11 of 12 PASS unique_stg_order_items_order_item_id ............................. [[32mPASS[0m in 0.02s]
+[0m00:48:26.819741 [debug] [Thread-1 (]: Finished running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:48:26.820207 [debug] [Thread-1 (]: Began running node model.treez_dbt.fct_order_items
+[0m00:48:26.820585 [info ] [Thread-1 (]: 12 of 12 START sql table model main.fct_order_items ............................ [RUN]
+[0m00:48:26.820886 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108, now model.treez_dbt.fct_order_items)
+[0m00:48:26.821078 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.fct_order_items
+[0m00:48:26.822328 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.fct_order_items"
+[0m00:48:26.822705 [debug] [Thread-1 (]: Began executing node model.treez_dbt.fct_order_items
+[0m00:48:26.824114 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.fct_order_items"
+[0m00:48:26.824476 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.824649 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: BEGIN
+[0m00:48:26.824802 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:48:26.825105 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.825267 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.825444 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."fct_order_items__dbt_tmp"
+  
+    as (
+      with items as (
+    select * from "treez_scd2"."main"."stg_order_items"
+),
+orders as (
+    select * from "treez_scd2"."main"."dim_orders_current"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    o.store_id,
+    o.customer_id,
+    i.product_id,
+    i.quantity,
+    i.unit_price,
+    i.discount_amount,
+    (i.quantity * i.unit_price - i.discount_amount) as net_revenue,
+    o.order_status as current_order_status
+from items i
+join orders o on i.order_id = o.order_id
+    );
+  
+  
+[0m00:48:26.833797 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:48:26.834445 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.834635 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_order_items'
+  
+[0m00:48:26.835061 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.835765 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.835960 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_order_items'
+  
+[0m00:48:26.836383 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.837699 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.837908 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+alter table "treez_scd2"."main"."fct_order_items" rename to "fct_order_items__dbt_backup"
+[0m00:48:26.838217 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.839233 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.839417 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+alter table "treez_scd2"."main"."fct_order_items__dbt_tmp" rename to "fct_order_items"
+[0m00:48:26.839682 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.840558 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:48:26.840734 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.840899 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:48:26.841469 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.842369 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:48:26.842565 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+      drop table if exists "treez_scd2"."main"."fct_order_items__dbt_backup" cascade
+    
+[0m00:48:26.843024 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:48:26.843687 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: Close
+[0m00:48:26.844006 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3a389201-1915-494a-b830-439c3826e827', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ef467b0>]}
+[0m00:48:26.844376 [info ] [Thread-1 (]: 12 of 12 OK created sql table model main.fct_order_items ....................... [[32mOK[0m in 0.02s]
+[0m00:48:26.844663 [debug] [Thread-1 (]: Finished running node model.treez_dbt.fct_order_items
+[0m00:48:26.845464 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:48:26.845636 [debug] [MainThread]: On master: BEGIN
+[0m00:48:26.845772 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:48:26.845992 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:48:26.846124 [debug] [MainThread]: On master: COMMIT
+[0m00:48:26.846254 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:48:26.846376 [debug] [MainThread]: On master: COMMIT
+[0m00:48:26.846604 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:48:26.846769 [debug] [MainThread]: On master: Close
+[0m00:48:26.846992 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:48:26.847197 [debug] [MainThread]: Connection 'model.treez_dbt.fct_order_items' was properly closed.
+[0m00:48:26.847432 [info ] [MainThread]: 
+[0m00:48:26.847619 [info ] [MainThread]: Finished running 3 table models, 5 data tests, 4 view models in 0 hours 0 minutes and 0.37 seconds (0.37s).
+[0m00:48:26.848668 [debug] [MainThread]: Command end result
+[0m00:48:26.871589 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:48:26.873341 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:48:26.874927 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:48:26.879875 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/varshinis/Projects/Treez assignment/target/run_results.json
+[0m00:48:26.880096 [info ] [MainThread]: 
+[0m00:48:26.880300 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m00:48:26.880591 [info ] [MainThread]: 
+[0m00:48:26.880924 [info ] [MainThread]: Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=12
+[0m00:48:26.883515 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 1.0000607, "process_in_blocks": "0", "process_kernel_time": 0.254403, "process_mem_max_rss": "200196096", "process_out_blocks": "0", "process_user_time": 1.709968}
+[0m00:48:26.883805 [debug] [MainThread]: Command `dbt build` succeeded at 00:48:26.883754 after 1.00 seconds
+[0m00:48:26.884020 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cf3d670>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10e7accb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f179790>]}
+[0m00:48:26.884235 [debug] [MainThread]: Flushing usage events
+[0m00:48:27.021977 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:52:08.765603 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10952c590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aa9e850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10aa9ead0>]}
+
+
+============================== 00:52:08.769541 | 9cd2f7a5-abae-47a2-b745-48e6a202556a ==============================
+[0m00:52:08.769541 [info ] [MainThread]: Running with dbt=1.12.0
+[0m00:52:08.769979 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'fail_fast': 'False', 'no_print': 'None', 'partial_parse': 'True', 'cache_selected_only': 'False', 'invocation_command': 'dbt build --profiles-dir .', 'log_format': 'default', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'warn_error': 'None', 'log_cache_events': 'False', 'use_colors': 'True', 'printer_width': '80', 'debug': 'False', 'maximum_seed_size_mib': '1', 'empty': 'False', 'version_check': 'True', 'log_path': '/Users/varshinis/Projects/Treez assignment/logs', 'profiles_dir': '.', 'target_path': 'None', 'indirect_selection': 'eager', 'hints_enabled': 'True'}
+[0m00:52:10.070934 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ab11a70>]}
+[0m00:52:10.110768 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1076a3350>]}
+[0m00:52:10.112439 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m00:52:10.175829 [debug] [MainThread]: checksum: a6594999cf44307f700ebbfc1a5829b224ab74dd00d5140f2ce2e72e40d7befd, vars: {}, profile: treez_profile, target: dev, version: 1.12.0
+[0m00:52:10.275341 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m00:52:10.275645 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m00:52:10.275806 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m00:52:10.282871 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b114e50>]}
+[0m00:52:10.377760 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:52:10.379958 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:52:10.390399 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:52:10.425344 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2763f0>]}
+[0m00:52:10.425691 [info ] [MainThread]: Found 7 models, 5 data tests, 4 sources, 486 macros
+[0m00:52:10.427548 [info ] [MainThread]: 
+[0m00:52:10.427762 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m00:52:10.427911 [info ] [MainThread]: 
+[0m00:52:10.428233 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m00:52:10.431610 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_treez_scd2'
+[0m00:52:10.469485 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2"
+[0m00:52:10.469806 [debug] [ThreadPool]: On list_treez_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"treez_scd2"'
+    
+  
+  
+[0m00:52:10.469984 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m00:52:10.480641 [debug] [ThreadPool]: SQL status: OK in 0.011 seconds
+[0m00:52:10.481462 [debug] [ThreadPool]: On list_treez_scd2: Close
+[0m00:52:10.481909 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_treez_scd2, now create_treez_scd2_main)
+[0m00:52:10.482176 [debug] [ThreadPool]: Creating schema "database: "treez_scd2"
+schema: "main"
+"
+[0m00:52:10.486286 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:52:10.486504 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='treez_scd2'
+        and type='sqlite'
+    
+  
+[0m00:52:10.486673 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:52:10.487309 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m00:52:10.488126 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:52:10.488309 [debug] [ThreadPool]: On create_treez_scd2_main: BEGIN
+[0m00:52:10.488560 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:52:10.488697 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:52:10.488835 [debug] [ThreadPool]: On create_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "create_treez_scd2_main"} */
+
+    
+    
+        create schema if not exists "treez_scd2"."main"
+    
+[0m00:52:10.489135 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:52:10.489547 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:52:10.489702 [debug] [ThreadPool]: Using duckdb connection "create_treez_scd2_main"
+[0m00:52:10.489839 [debug] [ThreadPool]: On create_treez_scd2_main: COMMIT
+[0m00:52:10.490037 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:52:10.490176 [debug] [ThreadPool]: On create_treez_scd2_main: Close
+[0m00:52:10.491114 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_treez_scd2_main, now list_treez_scd2_main)
+[0m00:52:10.494154 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:52:10.494321 [debug] [ThreadPool]: On list_treez_scd2_main: BEGIN
+[0m00:52:10.494454 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m00:52:10.494674 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m00:52:10.494801 [debug] [ThreadPool]: Using duckdb connection "list_treez_scd2_main"
+[0m00:52:10.494954 [debug] [ThreadPool]: On list_treez_scd2_main: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "connection_name": "list_treez_scd2_main"} */
+select
+      'treez_scd2' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main'
+    and lower(table_catalog) = 'treez_scd2'
+  
+[0m00:52:10.497144 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m00:52:10.497873 [debug] [ThreadPool]: On list_treez_scd2_main: ROLLBACK
+[0m00:52:10.498529 [debug] [ThreadPool]: Failed to rollback 'list_treez_scd2_main'
+[0m00:52:10.498691 [debug] [ThreadPool]: On list_treez_scd2_main: Close
+[0m00:52:10.499555 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2dba10>]}
+[0m00:52:10.499833 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:52:10.499990 [debug] [MainThread]: On master: BEGIN
+[0m00:52:10.500153 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m00:52:10.500589 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:52:10.500756 [debug] [MainThread]: On master: COMMIT
+[0m00:52:10.500895 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:52:10.501024 [debug] [MainThread]: On master: COMMIT
+[0m00:52:10.501222 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:52:10.501357 [debug] [MainThread]: On master: Close
+[0m00:52:10.503091 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_events
+[0m00:52:10.503375 [info ] [Thread-1 (]: 1 of 12 START sql view model main.stg_order_events ............................. [RUN]
+[0m00:52:10.503615 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_treez_scd2_main, now model.treez_dbt.stg_order_events)
+[0m00:52:10.503794 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_events
+[0m00:52:10.507755 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_events"
+[0m00:52:10.508178 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_events
+[0m00:52:10.526791 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_events"
+[0m00:52:10.527336 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.527529 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: BEGIN
+[0m00:52:10.527695 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.528066 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.528230 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.528404 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_events__dbt_tmp" as (
+    with raw_events as (
+    select * from 'data/order_events.csv'
+)
+select
+    order_id,
+    store_id,
+    customer_id,
+    cast(event_seq as integer) as event_seq,
+    coalesce(
+        try_cast(event_ts as timestamp),
+        strptime(event_ts, '%m/%d/%Y %H:%M')
+    ) as event_at,
+    op as operation,
+    lower(trim(order_status)) as order_status
+from raw_events
+  );
+
+[0m00:52:10.538754 [debug] [Thread-1 (]: SQL status: OK in 0.010 seconds
+[0m00:52:10.542365 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.542579 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+alter view "treez_scd2"."main"."stg_order_events" rename to "stg_order_events__dbt_backup"
+[0m00:52:10.543015 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.544116 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.544301 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+alter view "treez_scd2"."main"."stg_order_events__dbt_tmp" rename to "stg_order_events"
+[0m00:52:10.544580 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.553170 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:52:10.553395 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.553563 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: COMMIT
+[0m00:52:10.554231 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:52:10.556942 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_events"
+[0m00:52:10.557138 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_events"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_events__dbt_backup" cascade
+    
+[0m00:52:10.557523 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.558925 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_events: Close
+[0m00:52:10.559967 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b73d160>]}
+[0m00:52:10.560340 [info ] [Thread-1 (]: 1 of 12 OK created sql view model main.stg_order_events ........................ [[32mOK[0m in 0.06s]
+[0m00:52:10.560667 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_events
+[0m00:52:10.560886 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_products
+[0m00:52:10.561283 [info ] [Thread-1 (]: 2 of 12 START sql view model main.stg_products ................................. [RUN]
+[0m00:52:10.561668 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_events, now model.treez_dbt.stg_products)
+[0m00:52:10.561876 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_products
+[0m00:52:10.562938 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_products"
+[0m00:52:10.563491 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_products
+[0m00:52:10.564955 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_products"
+[0m00:52:10.565312 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.565481 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: BEGIN
+[0m00:52:10.565641 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.565935 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.566097 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.566264 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+  
+  create view "treez_scd2"."main"."stg_products__dbt_tmp" as (
+    select
+    product_id,
+    product_name,
+    category,
+    cast(base_price as double) as base_price,
+    cast(is_active as boolean) as is_active
+from 'data/products.csv'
+  );
+
+[0m00:52:10.568112 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m00:52:10.569355 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.569538 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+alter view "treez_scd2"."main"."stg_products" rename to "stg_products__dbt_backup"
+[0m00:52:10.569827 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.570800 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.570981 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+alter view "treez_scd2"."main"."stg_products__dbt_tmp" rename to "stg_products"
+[0m00:52:10.571230 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.572006 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:52:10.572182 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.572341 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: COMMIT
+[0m00:52:10.572723 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.573669 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_products"
+[0m00:52:10.573866 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_products"} */
+
+      drop view if exists "treez_scd2"."main"."stg_products__dbt_backup" cascade
+    
+[0m00:52:10.574223 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.574939 [debug] [Thread-1 (]: On model.treez_dbt.stg_products: Close
+[0m00:52:10.575255 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b2d2bd0>]}
+[0m00:52:10.575607 [info ] [Thread-1 (]: 2 of 12 OK created sql view model main.stg_products ............................ [[32mOK[0m in 0.01s]
+[0m00:52:10.575893 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_products
+[0m00:52:10.576093 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_stores
+[0m00:52:10.576396 [info ] [Thread-1 (]: 3 of 12 START sql view model main.stg_stores ................................... [RUN]
+[0m00:52:10.576785 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_products, now model.treez_dbt.stg_stores)
+[0m00:52:10.576993 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_stores
+[0m00:52:10.578128 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_stores"
+[0m00:52:10.578611 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_stores
+[0m00:52:10.580125 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_stores"
+[0m00:52:10.580508 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.580677 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: BEGIN
+[0m00:52:10.580832 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.581147 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.581298 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.581459 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+  
+  create view "treez_scd2"."main"."stg_stores__dbt_tmp" as (
+    select
+    store_id,
+    store_name,
+    state,
+    tenant_id
+from 'data/stores.csv'
+  );
+
+[0m00:52:10.583238 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m00:52:10.584462 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.584653 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+alter view "treez_scd2"."main"."stg_stores" rename to "stg_stores__dbt_backup"
+[0m00:52:10.584945 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.585905 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.586082 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+alter view "treez_scd2"."main"."stg_stores__dbt_tmp" rename to "stg_stores"
+[0m00:52:10.586328 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.587088 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:52:10.587267 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.587425 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: COMMIT
+[0m00:52:10.587736 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.588473 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_stores"
+[0m00:52:10.588645 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_stores"} */
+
+      drop view if exists "treez_scd2"."main"."stg_stores__dbt_backup" cascade
+    
+[0m00:52:10.588942 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.589518 [debug] [Thread-1 (]: On model.treez_dbt.stg_stores: Close
+[0m00:52:10.589804 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b794f70>]}
+[0m00:52:10.590137 [info ] [Thread-1 (]: 3 of 12 OK created sql view model main.stg_stores .............................. [[32mOK[0m in 0.01s]
+[0m00:52:10.590413 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_stores
+[0m00:52:10.590608 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_scd2
+[0m00:52:10.590909 [info ] [Thread-1 (]: 4 of 12 START sql table model main.dim_orders_scd2 ............................. [RUN]
+[0m00:52:10.591211 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_stores, now model.treez_dbt.dim_orders_scd2)
+[0m00:52:10.591412 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_scd2
+[0m00:52:10.592635 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.593077 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_scd2
+[0m00:52:10.606366 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.606960 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.607167 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: BEGIN
+[0m00:52:10.607339 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.607755 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.607930 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.608116 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_scd2__dbt_tmp"
+  
+    as (
+      with events as (
+    select * from "treez_scd2"."main"."stg_order_events"
+),
+scd2 as (
+    select
+        order_id,
+        store_id,
+        customer_id,
+        case when operation = 'd' then 'deleted' else order_status end as order_status,
+        event_at as valid_from,
+        lead(event_at) over (partition by order_id order by event_seq) as valid_to,
+        case 
+            when lead(event_at) over (partition by order_id order by event_seq) is null then true 
+            else false 
+        end as is_current
+    from events
+)
+select * from scd2
+    );
+  
+  
+[0m00:52:10.620451 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m00:52:10.625148 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.625465 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_scd2'
+  
+[0m00:52:10.626082 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.626851 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.627050 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_scd2'
+  
+[0m00:52:10.627643 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.629179 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.629381 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+alter table "treez_scd2"."main"."dim_orders_scd2" rename to "dim_orders_scd2__dbt_backup"
+[0m00:52:10.629712 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.630745 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.630928 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+alter table "treez_scd2"."main"."dim_orders_scd2__dbt_tmp" rename to "dim_orders_scd2"
+[0m00:52:10.631196 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.634832 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:52:10.635137 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.635337 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: COMMIT
+[0m00:52:10.636403 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:52:10.637666 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_scd2"
+[0m00:52:10.637876 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_scd2"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_scd2__dbt_backup" cascade
+    
+[0m00:52:10.638578 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.639492 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_scd2: Close
+[0m00:52:10.639900 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b77acb0>]}
+[0m00:52:10.640366 [info ] [Thread-1 (]: 4 of 12 OK created sql table model main.dim_orders_scd2 ........................ [[32mOK[0m in 0.05s]
+[0m00:52:10.640744 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_scd2
+[0m00:52:10.641118 [debug] [Thread-1 (]: Began running node model.treez_dbt.stg_order_items
+[0m00:52:10.641546 [info ] [Thread-1 (]: 5 of 12 START sql view model main.stg_order_items .............................. [RUN]
+[0m00:52:10.642592 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_scd2, now model.treez_dbt.stg_order_items)
+[0m00:52:10.642975 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.stg_order_items
+[0m00:52:10.644812 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.stg_order_items"
+[0m00:52:10.645291 [debug] [Thread-1 (]: Began executing node model.treez_dbt.stg_order_items
+[0m00:52:10.646873 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.stg_order_items"
+[0m00:52:10.647267 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.647447 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: BEGIN
+[0m00:52:10.647614 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.648033 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.648201 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.648385 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+  
+  create view "treez_scd2"."main"."stg_order_items__dbt_tmp" as (
+    with raw_items as (
+    select * from 'data/order_items.csv'
+),
+products as (
+    select * from "treez_scd2"."main"."stg_products"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    i.product_id,
+    cast(i.quantity as integer) as quantity,
+    cast(regexp_replace(i.unit_price, '[\\$]', '') as double) as raw_unit_price,
+    case 
+        when cast(regexp_replace(i.unit_price, '[\\$]', '') as double) <= 0 
+        then p.base_price
+        else cast(regexp_replace(i.unit_price, '[\\$]', '') as double)
+    end as unit_price,
+    coalesce(cast(i.discount_amount as double), 0.0) as discount_amount
+from raw_items i
+left join products p on i.product_id = p.product_id
+  );
+
+[0m00:52:10.657996 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m00:52:10.660665 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.661113 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+alter view "treez_scd2"."main"."stg_order_items" rename to "stg_order_items__dbt_backup"
+[0m00:52:10.662004 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.663786 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.664024 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+alter view "treez_scd2"."main"."stg_order_items__dbt_tmp" rename to "stg_order_items"
+[0m00:52:10.664496 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.665846 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:52:10.666125 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.666388 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: COMMIT
+[0m00:52:10.667063 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.668066 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.stg_order_items"
+[0m00:52:10.668258 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.stg_order_items"} */
+
+      drop view if exists "treez_scd2"."main"."stg_order_items__dbt_backup" cascade
+    
+[0m00:52:10.668662 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.669412 [debug] [Thread-1 (]: On model.treez_dbt.stg_order_items: Close
+[0m00:52:10.669757 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b82e850>]}
+[0m00:52:10.670116 [info ] [Thread-1 (]: 5 of 12 OK created sql view model main.stg_order_items ......................... [[32mOK[0m in 0.03s]
+[0m00:52:10.670400 [debug] [Thread-1 (]: Finished running node model.treez_dbt.stg_order_items
+[0m00:52:10.670601 [debug] [Thread-1 (]: Began running node model.treez_dbt.dim_orders_current
+[0m00:52:10.670944 [info ] [Thread-1 (]: 6 of 12 START sql table model main.dim_orders_current .......................... [RUN]
+[0m00:52:10.671253 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.stg_order_items, now model.treez_dbt.dim_orders_current)
+[0m00:52:10.671485 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.dim_orders_current
+[0m00:52:10.672797 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.dim_orders_current"
+[0m00:52:10.673204 [debug] [Thread-1 (]: Began executing node model.treez_dbt.dim_orders_current
+[0m00:52:10.674637 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.dim_orders_current"
+[0m00:52:10.674984 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.675149 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: BEGIN
+[0m00:52:10.675306 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.675604 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.675755 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.675920 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."dim_orders_current__dbt_tmp"
+  
+    as (
+      select
+    order_id,
+    store_id,
+    customer_id,
+    order_status,
+    valid_from as last_updated_at,
+    is_current
+from "treez_scd2"."main"."dim_orders_scd2"
+where is_current = true
+    );
+  
+  
+[0m00:52:10.676756 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:52:10.677322 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.677502 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_current'
+  
+[0m00:52:10.677939 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.678699 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.678915 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'dim_orders_current'
+  
+[0m00:52:10.679462 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.680851 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.681049 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+alter table "treez_scd2"."main"."dim_orders_current" rename to "dim_orders_current__dbt_backup"
+[0m00:52:10.681378 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.682456 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.682679 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+alter table "treez_scd2"."main"."dim_orders_current__dbt_tmp" rename to "dim_orders_current"
+[0m00:52:10.683072 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.684032 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:52:10.684217 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.684386 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: COMMIT
+[0m00:52:10.685037 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.686004 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.dim_orders_current"
+[0m00:52:10.686394 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.dim_orders_current"} */
+
+      drop table if exists "treez_scd2"."main"."dim_orders_current__dbt_backup" cascade
+    
+[0m00:52:10.686929 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.687634 [debug] [Thread-1 (]: On model.treez_dbt.dim_orders_current: Close
+[0m00:52:10.688014 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ad3e970>]}
+[0m00:52:10.688425 [info ] [Thread-1 (]: 6 of 12 OK created sql table model main.dim_orders_current ..................... [[32mOK[0m in 0.02s]
+[0m00:52:10.688720 [debug] [Thread-1 (]: Finished running node model.treez_dbt.dim_orders_current
+[0m00:52:10.688935 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:52:10.689209 [info ] [Thread-1 (]: 7 of 12 START test not_null_stg_order_items_order_id ........................... [RUN]
+[0m00:52:10.689495 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.treez_dbt.dim_orders_current, now test.treez_dbt.not_null_stg_order_items_order_id.2063801f96)
+[0m00:52:10.689692 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:52:10.698533 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:52:10.699319 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:52:10.710372 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:52:10.710853 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:52:10.711036 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: BEGIN
+[0m00:52:10.711205 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.711594 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.711764 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"
+[0m00:52:10.711933 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_id.2063801f96"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_id
+from "treez_scd2"."main"."stg_order_items"
+where order_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:52:10.720070 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:52:10.722431 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: ROLLBACK
+[0m00:52:10.722871 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_id.2063801f96'
+[0m00:52:10.723053 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_id.2063801f96: Close
+[0m00:52:10.723411 [info ] [Thread-1 (]: 7 of 12 PASS not_null_stg_order_items_order_id ................................. [[32mPASS[0m in 0.03s]
+[0m00:52:10.723706 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_id.2063801f96
+[0m00:52:10.723914 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:52:10.724101 [info ] [Thread-1 (]: 8 of 12 START test not_null_stg_order_items_order_item_id ...................... [RUN]
+[0m00:52:10.724410 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_id.2063801f96, now test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35)
+[0m00:52:10.724625 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:52:10.728467 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:52:10.728858 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:52:10.729763 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:52:10.730111 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:52:10.730279 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: BEGIN
+[0m00:52:10.730436 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.730754 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.730909 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"
+[0m00:52:10.731084 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select order_item_id
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:52:10.738622 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:52:10.739554 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: ROLLBACK
+[0m00:52:10.739928 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35'
+[0m00:52:10.740102 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35: Close
+[0m00:52:10.740422 [info ] [Thread-1 (]: 8 of 12 PASS not_null_stg_order_items_order_item_id ............................ [[32mPASS[0m in 0.02s]
+[0m00:52:10.740700 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35
+[0m00:52:10.740907 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:52:10.741137 [info ] [Thread-1 (]: 9 of 12 START test not_null_stg_order_items_quantity ........................... [RUN]
+[0m00:52:10.741439 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_order_item_id.26a7e2bc35, now test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7)
+[0m00:52:10.741820 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:52:10.745886 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:52:10.746360 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:52:10.747289 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:52:10.747666 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:52:10.747844 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: BEGIN
+[0m00:52:10.748008 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.748378 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.748536 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"
+[0m00:52:10.748705 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select quantity
+from "treez_scd2"."main"."stg_order_items"
+where quantity is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:52:10.756170 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:52:10.757183 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: ROLLBACK
+[0m00:52:10.757726 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7'
+[0m00:52:10.757924 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7: Close
+[0m00:52:10.758280 [info ] [Thread-1 (]: 9 of 12 PASS not_null_stg_order_items_quantity ................................. [[32mPASS[0m in 0.02s]
+[0m00:52:10.758565 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7
+[0m00:52:10.758763 [debug] [Thread-1 (]: Began running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:52:10.758991 [info ] [Thread-1 (]: 10 of 12 START test not_null_stg_order_items_unit_price ........................ [RUN]
+[0m00:52:10.759243 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_quantity.ae199f05a7, now test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9)
+[0m00:52:10.759429 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:52:10.763275 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:52:10.763661 [debug] [Thread-1 (]: Began executing node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:52:10.764537 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:52:10.764881 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:52:10.765058 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: BEGIN
+[0m00:52:10.765218 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.765570 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.765727 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"
+[0m00:52:10.765958 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select unit_price
+from "treez_scd2"."main"."stg_order_items"
+where unit_price is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:52:10.774086 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:52:10.775160 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: ROLLBACK
+[0m00:52:10.775588 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9'
+[0m00:52:10.775779 [debug] [Thread-1 (]: On test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9: Close
+[0m00:52:10.776127 [info ] [Thread-1 (]: 10 of 12 PASS not_null_stg_order_items_unit_price .............................. [[32mPASS[0m in 0.02s]
+[0m00:52:10.776423 [debug] [Thread-1 (]: Finished running node test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9
+[0m00:52:10.776680 [debug] [Thread-1 (]: Began running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:52:10.776979 [info ] [Thread-1 (]: 11 of 12 START test unique_stg_order_items_order_item_id ....................... [RUN]
+[0m00:52:10.777238 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.not_null_stg_order_items_unit_price.ec7ea802e9, now test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108)
+[0m00:52:10.777422 [debug] [Thread-1 (]: Began compiling node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:52:10.782678 [debug] [Thread-1 (]: Writing injected SQL for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:52:10.783192 [debug] [Thread-1 (]: Began executing node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:52:10.784164 [debug] [Thread-1 (]: Writing runtime sql for node "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:52:10.784752 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:52:10.784943 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: BEGIN
+[0m00:52:10.785101 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.785425 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.785589 [debug] [Thread-1 (]: Using duckdb connection "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"
+[0m00:52:10.785760 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    order_item_id as unique_field,
+    count(*) as n_records
+
+from "treez_scd2"."main"."stg_order_items"
+where order_item_id is not null
+group by order_item_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m00:52:10.793487 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m00:52:10.794455 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: ROLLBACK
+[0m00:52:10.794841 [debug] [Thread-1 (]: Failed to rollback 'test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108'
+[0m00:52:10.795017 [debug] [Thread-1 (]: On test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108: Close
+[0m00:52:10.795363 [info ] [Thread-1 (]: 11 of 12 PASS unique_stg_order_items_order_item_id ............................. [[32mPASS[0m in 0.02s]
+[0m00:52:10.795644 [debug] [Thread-1 (]: Finished running node test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108
+[0m00:52:10.796183 [debug] [Thread-1 (]: Began running node model.treez_dbt.fct_order_items
+[0m00:52:10.796577 [info ] [Thread-1 (]: 12 of 12 START sql table model main.fct_order_items ............................ [RUN]
+[0m00:52:10.796869 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.treez_dbt.unique_stg_order_items_order_item_id.90e333a108, now model.treez_dbt.fct_order_items)
+[0m00:52:10.797076 [debug] [Thread-1 (]: Began compiling node model.treez_dbt.fct_order_items
+[0m00:52:10.798464 [debug] [Thread-1 (]: Writing injected SQL for node "model.treez_dbt.fct_order_items"
+[0m00:52:10.798853 [debug] [Thread-1 (]: Began executing node model.treez_dbt.fct_order_items
+[0m00:52:10.800430 [debug] [Thread-1 (]: Writing runtime sql for node "model.treez_dbt.fct_order_items"
+[0m00:52:10.800864 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.801057 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: BEGIN
+[0m00:52:10.801228 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m00:52:10.801573 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.801737 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.801916 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+  
+    
+    
+
+    create  table
+      "treez_scd2"."main"."fct_order_items__dbt_tmp"
+  
+    as (
+      with items as (
+    select * from "treez_scd2"."main"."stg_order_items"
+),
+orders as (
+    select * from "treez_scd2"."main"."dim_orders_current"
+)
+select
+    i.order_item_id,
+    i.order_id,
+    o.store_id,
+    o.customer_id,
+    i.product_id,
+    i.quantity,
+    i.unit_price,
+    i.discount_amount,
+    (i.quantity * i.unit_price - i.discount_amount) as net_revenue,
+    o.order_status as current_order_status
+from items i
+join orders o on i.order_id = o.order_id
+    );
+  
+  
+[0m00:52:10.810490 [debug] [Thread-1 (]: SQL status: OK in 0.008 seconds
+[0m00:52:10.811241 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.811456 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+    SELECT index_name
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_order_items'
+  
+[0m00:52:10.811932 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.812641 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.812837 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+    SELECT COUNT(*) as remaining_indexes
+    FROM duckdb_indexes()
+    WHERE schema_name = 'main'
+      AND table_name = 'fct_order_items'
+  
+[0m00:52:10.813459 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.814822 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.815013 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+alter table "treez_scd2"."main"."fct_order_items" rename to "fct_order_items__dbt_backup"
+[0m00:52:10.815320 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.816342 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.816526 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+alter table "treez_scd2"."main"."fct_order_items__dbt_tmp" rename to "fct_order_items"
+[0m00:52:10.816817 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.818016 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:52:10.818228 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.818401 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: COMMIT
+[0m00:52:10.819102 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m00:52:10.820057 [debug] [Thread-1 (]: Using duckdb connection "model.treez_dbt.fct_order_items"
+[0m00:52:10.820254 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: /* {"app": "dbt", "dbt_version": "1.12.0", "profile_name": "treez_profile", "target_name": "dev", "node_id": "model.treez_dbt.fct_order_items"} */
+
+      drop table if exists "treez_scd2"."main"."fct_order_items__dbt_backup" cascade
+    
+[0m00:52:10.820729 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m00:52:10.821421 [debug] [Thread-1 (]: On model.treez_dbt.fct_order_items: Close
+[0m00:52:10.821749 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '9cd2f7a5-abae-47a2-b745-48e6a202556a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b685850>]}
+[0m00:52:10.822111 [info ] [Thread-1 (]: 12 of 12 OK created sql table model main.fct_order_items ....................... [[32mOK[0m in 0.02s]
+[0m00:52:10.822404 [debug] [Thread-1 (]: Finished running node model.treez_dbt.fct_order_items
+[0m00:52:10.823243 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:52:10.823423 [debug] [MainThread]: On master: BEGIN
+[0m00:52:10.823560 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m00:52:10.823817 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:52:10.823956 [debug] [MainThread]: On master: COMMIT
+[0m00:52:10.824086 [debug] [MainThread]: Using duckdb connection "master"
+[0m00:52:10.824210 [debug] [MainThread]: On master: COMMIT
+[0m00:52:10.824397 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m00:52:10.824530 [debug] [MainThread]: On master: Close
+[0m00:52:10.824722 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m00:52:10.824855 [debug] [MainThread]: Connection 'model.treez_dbt.fct_order_items' was properly closed.
+[0m00:52:10.825042 [info ] [MainThread]: 
+[0m00:52:10.825206 [info ] [MainThread]: Finished running 3 table models, 5 data tests, 4 view models in 0 hours 0 minutes and 0.40 seconds (0.40s).
+[0m00:52:10.826249 [debug] [MainThread]: Command end result
+[0m00:52:10.848690 [debug] [MainThread]: Wrote artifact WritableManifest to /Users/varshinis/Projects/Treez assignment/target/manifest.json
+[0m00:52:10.850563 [debug] [MainThread]: Wrote artifact SemanticManifest to /Users/varshinis/Projects/Treez assignment/target/semantic_manifest.json
+[0m00:52:10.852458 [debug] [MainThread]: Wrote artifact OsiDocument to /Users/varshinis/Projects/Treez assignment/target/osi_document.json
+[0m00:52:10.857612 [debug] [MainThread]: Wrote artifact RunExecutionResult to /Users/varshinis/Projects/Treez assignment/target/run_results.json
+[0m00:52:10.857793 [info ] [MainThread]: 
+[0m00:52:10.857995 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m00:52:10.858146 [info ] [MainThread]: 
+[0m00:52:10.858318 [info ] [MainThread]: Done. PASS=12 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=12
+[0m00:52:10.860385 [debug] [MainThread]: Resource report: {"command_name": "build", "command_success": true, "command_wall_clock_time": 2.1536915, "process_in_blocks": "0", "process_kernel_time": 0.276652, "process_mem_max_rss": "202604544", "process_out_blocks": "0", "process_user_time": 1.7737}
+[0m00:52:10.860642 [debug] [MainThread]: Command `dbt build` succeeded at 00:52:10.860593 after 2.15 seconds
+[0m00:52:10.860842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1075f44d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b84c410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b8d7290>]}
+[0m00:52:10.861039 [debug] [MainThread]: Flushing usage events
+[0m00:52:11.147389 [debug] [MainThread]: An error was encountered while trying to flush usage events

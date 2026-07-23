@@ -1,0 +1,7 @@
+treez_profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: outputs/treez_scd2.duckdb
+      schema: main
