@@ -1,7 +1,4 @@
 # Treez Event Stream Challenge: Solutions
-
-This file contains the written solutions and architectural details for the 6 questions of the Treez Data Platform Internship take-home exercise.
-
 ---
 
 ## Question 1: Reconstruct the Current State of Each Order
@@ -114,4 +111,5 @@ These tests run automatically on each build to ensure no corrupted data violates
 
 ## Personal Statement
 
-This project interests me because of the real-world complexity of change-data-capture (CDC) pipelines and the opportunity to turn messy event streams into clean, audit-ready data models. I am excited to work with tools like DuckDB and dbt to solve high-throughput data challenges and build scalable analytical systems. From this internship, I hope to gain hands-on experience in building enterprise-grade data platforms, collaborate with experienced engineers, and contribute to solving complex data problems in a fast-growing industry.
+I've spent the last two years building CDC-adjacent pipelines: reconstructing entity state from append-only event logs, implementing medallion architecture on Databricks, and building drift-detection systems that catch schema mutations before they propagate downstream — so this exercise sits squarely in the problem space I find most interesting. What I want from this internship is exposure to how a data platform team handles these problems at real production scale , a new forum
+and to sharpen my judgment on the tradeoffs between correctness, latency, and compute cost that only show up once a system is running continuously rather than in a one-off notebook.
